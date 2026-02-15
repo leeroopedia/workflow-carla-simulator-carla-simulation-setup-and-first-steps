@@ -1,0 +1,12 @@
+# CARLA Python API — install via pip or build from source
+# See: https://pypi.org/project/carla/
+carla>=0.9.14
+
+# Configuration
+PyYAML>=6.0
+
+# Optional: for tests
+pytest>=7.0
+
+# Optional: for point-cloud / image post-processing
+numpy>=1.23
